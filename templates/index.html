@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Free Facebook Video Downloader Online | FB Downloader in HD</title>
+    <meta name="description" content="Download Facebook videos for free in HD and SD quality. Our online FB downloader is fast, secure, and easy to use. No software installation needed.">
+    <meta name="keywords" content="facebook video downloader, fb downloader, download facebook video, free video downloader, online fb downloader, facebook reels download, fb reels, download facebook story">
+    
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #e9ebee; margin: 0; }
+        
+        .top-banner-ad {
+            width: 100%;
+            height: 90px;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .main-container { 
+            display: flex; 
+            justify-content: center; 
+            align-items: flex-start;
+            padding: 20px; 
+            gap: 20px; 
+            min-height: calc(100vh - 90px);
+        }
+        
+        .content-area {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .vertical-ads-area {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .ad-unit-vertical {
+            width: 160px;
+            height: 600px;
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #888;
+        }
+
+        h1 { color: #1c1e21; margin-bottom: 25px; font-weight: 700; }
+        .description { color: #606770; margin-bottom: 30px; font-size: 1.1em; }
+        form { display: flex; flex-direction: column; align-items: center; }
+        input[type="text"] { width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px; transition: border-color 0.3s; }
+        input[type="text"]:focus { outline: none; border-color: #1877f2; }
+        input[type="submit"] { width: 100%; padding: 15px; background-color: #1877f2; color: white; border: none; border-radius: 8px; cursor: pointer; font-size: 18px; font-weight: bold; transition: background-color 0.3s; }
+        input[type="submit"]:hover { background-color: #166fe5; }
+        .download-link { margin-top: 30px; }
+        .download-link a { display: block; width: 100%; padding: 15px; background-color: #42b72a; color: white; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 18px; transition: background-color 0.3s; }
+        .download-link a:hover { background-color: #36a420; }
+        .video-preview { margin-top: 20px; border: 1px solid #ddd; padding: 10px; border-radius: 8px; }
+        .video-preview h3 { margin-top: 0; }
+        .error { color: #ff0000; margin-top: 15px; font-weight: bold; }
+        
+        .seo-content { text-align: left; margin-top: 40px; }
+        .seo-content h2 { color: #1c1e21; font-size: 24px; margin-bottom: 15px; }
+        .seo-content h3 { color: #1877f2; font-size: 20px; margin-top: 20px; }
+        .seo-content p, .seo-content ul { color: #606770; line-height: 1.6; }
+        .seo-content ul { padding-left: 20px; }
+        .seo-content li { margin-bottom: 10px; }
+        
+        @media (max-width: 1200px) {
+            .main-container { flex-direction: column; align-items: center; padding: 20px; }
+            .vertical-ads-area { flex-direction: row; justify-content: center; width: 100%; }
+            .ad-unit-vertical { width: 46%; height: auto; }
+        }
+    </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="top-banner-ad">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1234567890123456" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <div class="main-container">
+        <div class="vertical-ads-area">
+            <div class="ad-unit-vertical">
+                <ins class="adsbygoogle" style="display:inline-block;width:160px;height:600px" data-ad-client="ca-pub-1234567890123456" data-ad-slot="4444444444"></ins>
+                <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+        </div>
+
+        <div class="content-area">
+            <h1>Free Facebook Video Downloader</h1>
+            <p class="description">Facebook video ka URL yahan paste karein aur HD ya SD quality mein download karein:</p>
+            <form method="POST" action="/">
+                <input type="text" name="url" placeholder="Video URL yahan paste karein" required>
+                <input type="submit" value="Download">
+            </form>
+
+            {% if download_link %}
+                <div class="video-preview">
+                    {% if thumbnail_url %}
+                        <img src="{{ thumbnail_url }}" alt="{{ video_title }}" style="width:100%; height:auto; border-radius: 6px; margin-bottom: 10px;">
+                    {% endif %}
+                    <h3>{{ video_title }}</h3>
+                </div>
+                <div class="download-link">
+                    <a href="{{ download_link }}" target="_blank" download>Download Video</a>
+                </div>
+            {% endif %}
+
+            {% if error %}
+                <p class="error">{{ error }}</p>
+            {% endif %}
+
+            <div class="seo-content">
+                <h2>FB Video Downloader - Fast & Free Tool</h2>
+                <p>Hamara **online Facebook video downloader** tool aapko Facebook se videos download karne mein madad karta hai. Aap bina kisi software ko install kiye, sirf URL paste karke videos ko HD ya SD quality mein download kar sakte hain.</p>
+                
+                <h3>How to Download Facebook Videos?</h3>
+                <p>Videos download karna bahut aasan hai. Bas in teen steps ko follow karein:</p>
+                <ul>
+                    <li>**Step 1:** Facebook par jaakar us video ka URL copy karein jise aap download karna chahte hain.</li>
+                    <li>**Step 2:** Is tool ke upar diye gaye input box mein URL paste karein.</li>
+                    <li>**Step 3:** "Download" button par click karein. Aapko video ka preview aur download link mil jayega.</li>
+                </ul>
+                
+                <h3>Features of Our FB Downloader</h3>
+                <ul>
+                    <li>**Free and Easy to Use:** Hamara tool bilkul muft hai aur iska istemal karna bahut aasan hai.</li>
+                    <li>**HD Quality:** Aap videos ko HD (High Definition) quality mein download kar sakte hain.</li>
+                    <li>**Secure and Fast:** Yeh ek surakshit aur tezi se kaam karne wala tool hai.</li>
+                    <li>**Supports All Devices:** Aap ise mobile, tablet, ya computer par bhi istemal kar sakte hain.</li>
+                </ul>
+
+                <h3>FAQ (Frequently Asked Questions)</h3>
+                <p><strong>Q: Is this tool free?</strong><br>
+                A: Yes, our Facebook Video Downloader is completely free to use. There are no hidden charges.</p>
+                
+                <p><strong>Q: Is it safe to use this tool?</strong><br>
+                A: Yes, our tool is 100% safe. We do not store any of your data or videos on our servers.</p>
+                
+                <p><strong>Q: Can I download private videos?</strong><br>
+                A: Currently, our tool only supports public videos. Private videos require special access.</p>
+            </div>
+        </div>
+
+        <div class="vertical-ads-area">
+            <div class="ad-unit-vertical">
+                <ins class="adsbygoogle" style="display:inline-block;width:160px;height:600px" data-ad-client="ca-pub-1234567890123456" data-ad-slot="5555555555"></ins>
+                <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
